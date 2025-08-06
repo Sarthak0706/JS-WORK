@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Counter App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" id="loginContainer">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div class="container" id="dashboard" style="display:none;">
+    <h2>Welcome, <span id="displayUser"></span>!</h2>
+    <p>You have logged in <span id="loginCount">0</span> times.</p>
+    <button onclick="updateCount(1)">➕ Increment</button>
+    <button class="btn-danger" onclick="updateCount(-1)">➖ Decrement</button>
+    <br><br>
+    <button onclick="logout()">Logout</button>
+    <button onclick="debugStorage()">🔍 Debug Storage</button>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="script.js"></script>
+</body>
+</html> -->
